@@ -1,0 +1,11 @@
+strands-agents
+strands-agents-tools
+mcp
+boto3
+bedrock-agentcore
+bedrock-agentcore-starter-toolkit
+python-dotenv
+requests
+requests-aws4auth
+nest_asyncio
+playwright
