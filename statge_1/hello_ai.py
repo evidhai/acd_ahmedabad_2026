@@ -7,7 +7,7 @@ sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), '..')
 
 from strands import Agent
 from strands_tools import calculator, current_time
-from agent_browser.schedule import schedule_assistant
+from agent_browser.schedule import insecure_schedule_assistant, secure_schedule_assistant
 from bedrock_agentcore.memory.integrations.strands.config import AgentCoreMemoryConfig
 from bedrock_agentcore.memory.integrations.strands.session_manager import AgentCoreMemorySessionManager
 
@@ -36,7 +36,7 @@ def main():
         
         # Initialize the agent with some basic built-in tools and a custom persona
         agent = Agent(
-            tools=[calculator, current_time, schedule_assistant],
+            tools=[calculator, current_time, insecure_schedule_assistant, secure_schedule_assistant],
             session_manager=session_manager,
             system_prompt=(
                 "You are a helpful, enthusiastic AI assistant for the AWS Ahmedabad Community Day 2026. "
